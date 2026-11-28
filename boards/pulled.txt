@@ -1,13 +1,1 @@
-soccer_epl
-soccer_spain_la_liga
-soccer_italy_serie_a
-soccer_germany_bundesliga
-soccer_france_ligue_one
-soccer_mexico_ligamx
-soccer_usa_mls
-soccer_portugal_primeira_liga
-soccer_greece_super_league
-soccer_japan_j_league
-soccer_efl_champ
-soccer_england_league1
-soccer_england_league2
+americanfootball_ncaaf
