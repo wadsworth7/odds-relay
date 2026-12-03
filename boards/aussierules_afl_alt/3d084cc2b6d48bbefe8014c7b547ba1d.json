@@ -1,1 +1,1 @@
-{"id":"3d084cc2b6d48bbefe8014c7b547ba1d","sport_key":"aussierules_afl","sport_title":"AFL","commence_time":"2027-03-21T02:10:00Z","home_team":"North Melbourne Kangaroos","away_team":"Port Adelaide Power","bookmakers":[]}
+{"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}

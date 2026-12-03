@@ -1,1 +1,1 @@
-{"id":"658c69de73b745da5671065668d15cc8","sport_key":"aussierules_afl","sport_title":"AFL","commence_time":"2027-03-20T08:40:00Z","home_team":"St Kilda Saints","away_team":"Collingwood Magpies","bookmakers":[]}
+{"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}

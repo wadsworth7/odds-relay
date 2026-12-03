@@ -1,1 +1,1 @@
-{"id":"4ff99e0e02c853759c408240efd30967","sport_key":"aussierules_afl","sport_title":"AFL","commence_time":"2027-03-21T07:10:00Z","home_team":"West Coast Eagles","away_team":"Gold Coast Suns","bookmakers":[]}
+{"message":"Requests are too frequent","error_code":"EXCEEDED_FREQ_LIMIT","details_url":"https://the-odds-api.com/liveapi/guides/v4/api-error-codes.html#exceeded-freq-limit"}
