@@ -1,3 +1,5 @@
+basketball_ncaab
+basketball_wncaab
 basketball_nba
 americanfootball_ncaaf
 americanfootball_ncaaf_fcs
