@@ -1,1 +1,3 @@
-basketball_ncaab
+basketball_nba
+americanfootball_nfl
+soccer_epl
