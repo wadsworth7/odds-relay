@@ -1,2 +1,1 @@
-basketball_nba
-americanfootball_nfl
+soccer_uefa_champs_league
