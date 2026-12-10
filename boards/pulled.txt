@@ -1,2 +1,1 @@
-basketball_wncaab
-basketball_ncaab
+soccer_mexico_ligamx
