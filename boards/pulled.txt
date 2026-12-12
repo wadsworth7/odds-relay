@@ -1,3 +1,1 @@
-icehockey_nhl
-basketball_nba
-basketball_ncaab
+americanfootball_ncaaf
