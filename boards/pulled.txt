@@ -1,1 +1,2 @@
-americanfootball_ncaaf
+basketball_nba
+mma_mixed_martial_arts
